@@ -1,2 +1,3 @@
-# auto-quiz-platform-x2jg
-Automated issue comment bot repository
+# Auto Quiz Platform X2Jg
+
+Automated issue comment bot repository.
